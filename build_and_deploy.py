@@ -40,6 +40,7 @@ APPS = [
         "flag": "🇯🇵",
         "app_store_id": "6836279889",
         "app_store_url": "https://apps.apple.com/app/id6836279889",
+        "google_play_url": "https://play.google.com/store/apps/details?id=fun.appengine.nihongo",
         "website_url": "https://nihongo.appengine.fun",
         "version": "1.2.0",
         "title": {
@@ -145,6 +146,7 @@ APPS = [
         "flag": "🇺🇸",
         "app_store_id": "6837609680",
         "app_store_url": "https://apps.apple.com/app/id6837609680",
+        "google_play_url": "https://play.google.com/store/apps/details?id=fun.appengine.englishgo",
         "website_url": "https://englishgo.appengine.fun",
         "version": "1.0.0",
         "title": {
@@ -250,6 +252,7 @@ APPS = [
         "flag": "🇪🇸",
         "app_store_id": "6837611917",
         "app_store_url": "https://apps.apple.com/app/id6837611917",
+        "google_play_url": "https://play.google.com/store/apps/details?id=fun.appengine.espanolgo",
         "website_url": "https://espanolgo.appengine.fun",
         "version": "1.0.0",
         "title": {
@@ -355,6 +358,7 @@ APPS = [
         "flag": "🇰🇷",
         "app_store_id": "6838241626",
         "app_store_url": "https://apps.apple.com/app/id6838241626",
+        "google_play_url": "https://play.google.com/store/apps/details?id=fun.appengine.koreango",
         "website_url": "https://koreango.appengine.fun",
         "version": "1.0.0",
         "title": {
@@ -460,6 +464,7 @@ APPS = [
         "flag": "🇹🇼",
         "app_store_id": "6838245896",
         "app_store_url": "https://apps.apple.com/app/id6838245896",
+        "google_play_url": "",
         "website_url": "https://mandaringo.appengine.fun",
         "version": "1.0.0",
         "title": {
@@ -661,9 +666,9 @@ COMPARISON_ITEMS = [
 CONTENT = {
     "en": {
         "html_lang": "en",
-        "title": "AE Languages — 5 Native Travel Language Apps for iPhone & iPad",
-        "desc": "Explore all 5 AE Interactive Travel Language Go apps—NihonGo, EnglishGo, EspanolGo, KoreanGo, and MandarinGo. 500 real travel dialogue videos, interactive sound labs, guided voice practice, live 2-way translation, and zero tracking.",
-        "keywords": "AE Interactive,NihonGo,EnglishGo,EspanolGo,KoreanGo,MandarinGo,travel language apps,Japanese,Korean,Spanish,English,Mandarin,iOS",
+        "title": "AE Languages — Free Offline Travel Language Apps (iOS & Android)",
+        "desc": "5 free, zero-ad travel language apps for iOS & Android: Japanese, English, Spanish, Korean & Mandarin. 500 real travel videos, voice practice & live 2-way translation.",
+        "keywords": "AE Interactive,NihonGo,EnglishGo,EspanolGo,KoreanGo,MandarinGo,travel language apps,Japanese,Korean,Spanish,English,Mandarin,iOS,Android,Google Play",
         "brand_name": "AE Languages",
         "nav_apps": "5 Apps",
         "nav_compare": "Audio Compare",
@@ -671,10 +676,10 @@ CONTENT = {
         "nav_privacy": "Privacy",
         "nav_support": "Support",
         "nav_studio": "AE Studio",
-        "hero_badge": "5 LIVE APPS · IPHONE, IPAD & IPHONE DUO · ZERO ACCOUNTS · ZERO ADS",
+        "hero_badge": "5 APPS · IPHONE, IPAD & ANDROID · ZERO ACCOUNTS · ZERO ADS",
         "hero_title": "Speak Real Travel Phrases Across <span>5 Languages</span>",
-        "hero_sub": "Japanese, English, Spanish, Korean, and Mandarin—each built natively in Swift with 15 structured lessons, 100 real-world travel dialogue videos, interactive sound labs, 12-scene Guided Voice Practice, and live 2-way translation.",
-        "status_pill": "All 5 Apps Live Now on App Store · Free Forever + Optional $3.99 Lifetime Pro",
+        "hero_sub": "Japanese, English, Spanish, Korean, and Mandarin—built natively for iOS & Android with 15 structured lessons, 100 real-world travel dialogue videos, interactive sound labs, 12-scene Guided Voice Practice, and live 2-way translation.",
+        "status_pill": "Live on App Store (All 5) & Google Play (JP / EN / ES / KR live) · Free + Optional $3.99 Pro",
         "cta_primary": "Choose Your Language ↓",
         "cta_audio": "▶ Compare 5 Languages",
         "cta_matrix": "See Full Suite ↓",
@@ -687,9 +692,11 @@ CONTENT = {
         ],
         "picker_badge": "WHERE ARE YOU FLYING NEXT?",
         "picker_title": "Pick a Destination to Preview Inside the App",
-        "picker_sub": "Tap any language below to hear actual bundled studio MP3s, inspect real iPhone previews, and jump straight to App Store or its dedicated site.",
+        "picker_sub": "Tap any language below to hear actual bundled studio MP3s, inspect real app previews, and download free on App Store or Google Play.",
         "btn_appstore_sub": "Download Free on",
         "btn_appstore_main": "App Store",
+        "btn_play_sub": "Get it on",
+        "btn_play_main": "Google Play",
         "btn_site": "Open Official Site →",
         "btn_play": "Play",
         "btn_playing": "Playing",
@@ -698,7 +705,7 @@ CONTENT = {
         "cmp_title": "Hear Checkout Phrases Side-by-Side",
         "cmp_sub": "Every phrase below plays directly from the real studio audio bundled inside NihonGo, EnglishGo, EspanolGo, KoreanGo, and MandarinGo.",
         "grid_badge": "COMPLETE TRAVEL GO SUITE",
-        "grid_title": "All 5 Native iOS & iPadOS Language Apps",
+        "grid_title": "All 5 Native iOS & Android Travel Language Apps",
         "grid_sub": "Start free with full sound charts, 24 minimal pairs, 160 SM-2 flashcards, Units 1–3, 10 videos, and daily speaking turns—or unlock everything forever for $3.99.",
         "matrix_badge": "SIDE-BY-SIDE COMPARISON",
         "matrix_title": "Shared Architecture. Deep Language Craft.",
@@ -711,29 +718,29 @@ CONTENT = {
             ("🎬", "100 Real Travel Video Dialogues Each", "500 chronological airport, café, dining, transit, hotel, and pharmacy video scenarios—200 studio audio recordings per app."),
             ("💬", "12 Guided Voice Roleplay Missions", "Local staff open the dialogue on-device while helpful native-script phrase hints stay visible onscreen as you respond."),
             ("🗣️", "Live 2-Way Voice Interpreter", "Speak or type between your native language and Japanese, English, Spanish, Korean, or Mandarin with fullscreen counter cards."),
-            ("🔒", "Zero Sign-In · Zero Trackers", "No accounts, no ads, no third-party telemetry SDKs. Learning streaks and SRS flashcards stay locally inside Apple UserDefaults."),
+            ("🔒", "Zero Sign-In · Zero Trackers", "No accounts, no ads, no third-party telemetry SDKs. Learning streaks and SRS flashcards stay locally inside iOS UserDefaults or Android SharedPreferences."),
         ],
         "privacy_title": "Privacy Policy — AE Travel Language Series",
-        "privacy_updated": "Last Updated: November 26, 2026",
+        "privacy_updated": "Last Updated: December 25, 2026",
         "privacy_sections": [
-            ("1. Zero Trackers Across This Hub & All 5 Apps", "languages.appengine.fun is operated by AE Interactive (AppEngine Interactive). This portal sets zero tracking cookies, includes zero analytics or advertising scripts, and shares strict zero-collection privacy with NihonGo, EnglishGo, EspanolGo, KoreanGo, and MandarinGo (App Store Privacy Nutrition Label: Data Not Collected / NSPrivacyTracking = false)."),
-            ("2. On-Device Learning Progress & Apple Frameworks", "All flashcards, stroke tracing progress, preferences, and streaks are stored locally on your iPhone or iPad via Apple UserDefaults (Required Reason API CA92.1). Voice practice and live two-way translations run through Apple's native Speech, Translation, and system language frameworks without account sign-in."),
+            ("1. Zero Trackers Across This Hub & All 5 Apps", "languages.appengine.fun is operated by AE Interactive (AppEngine Interactive). This portal sets zero tracking cookies, includes zero analytics or advertising scripts, and shares strict zero-collection privacy with NihonGo, EnglishGo, EspanolGo, KoreanGo, and MandarinGo (App Store Privacy: Data Not Collected / Google Play Data Safety: zero data collected or shared)."),
+            ("2. On-Device Progress & Native Frameworks", "All flashcards, stroke tracing progress, preferences, and streaks stay locally on device via Apple UserDefaults (CA92.1) or Android SharedPreferences. Voice practice and live two-way translations run on-device via Apple frameworks on iOS or SpeechRecognizer & Google ML Kit on Android."),
             ("3. Dedicated Privacy Policy Links per App", "You can also inspect app-specific privacy statements on nihongo.appengine.fun/privacy, englishgo.appengine.fun/privacy, espanolgo.appengine.fun/privacy, koreango.appengine.fun/privacy, and mandaringo.appengine.fun/privacy."),
             ("4. Contact AE Interactive", "Questions or privacy requests? Email help@appengine.fun."),
         ],
         "support_title": "Support & Compatibility — AE Travel Language Series",
-        "support_sub": "System requirements, offline translation packs, App Store links, and direct developer support across all 5 apps.",
+        "support_sub": "System requirements, offline translation packs, App Store & Google Play links, and developer support.",
         "support_cards": [
-            ("Offline Curriculum, Videos & Flashcards", "Every unit, 100 scenario videos, sound charts, handwriting canvas, 160 SM-2 flashcards, and 18 grammar drills work offline on any iPhone or iPad running iOS / iPadOS 17.0+ without creating an account."),
-            ("Guided Voice Practice & Live 2-Way Translation", "On-device Guided Roleplay runs via Apple's native system language model on iOS / iPadOS 26.0+ (with full phrase-guided fallback on iOS 17+). Before flying, download offline Apple Translate language packs in iOS Settings -> Apps -> Translate."),
-            ("One-Time $3.99 Lifetime Unlock + Restore", "Each app includes a generous Free Forever tier plus an optional $3.99 one-time Lifetime Pro upgrade (no subscriptions). Tap Restore Purchases on any device signed into your Apple ID."),
+            ("Offline Curriculum, Videos & Flashcards", "Every unit, 100 scenario videos, sound charts, handwriting canvas, 160 SM-2 flashcards, and 18 grammar drills work offline without signing in on iOS / iPadOS 17.0+ and Android 8.0+ (videos bundled via Play Asset Delivery)."),
+            ("Guided Voice Practice & Live 2-Way Translation", "On iOS 26.0+ (with iOS 17+ phrase fallback) runs via Apple's native frameworks; Android 8.0+ uses native SpeechRecognizer and Google ML Kit offline packs downloaded once inside Interpreter."),
+            ("One-Time $3.99 Lifetime Unlock + Restore", "Each app includes a generous Free Forever tier plus an optional $3.99 one-time Lifetime Pro upgrade (no subscriptions). Tap Restore Purchases on iOS or Android anytime."),
             ("Direct Support & App Pages", "Email AE Interactive at help@appengine.fun (typically replies within 24 hours), or visit each app's dedicated site below for FAQs."),
         ],
         "footer_rights": "© 2026 AE Interactive. All rights reserved.",
     },
     "zh-Hant": {
         "html_lang": "zh-Hant",
-        "title": "AE Languages — 五大獨立語言旅遊學習 App 家族｜iPhone 與 iPad 原生打造",
+        "title": "AE Languages — 5 款免費離線旅遊語言 App（日英西韓華）",
         "desc": "一次瀏覽 AE Interactive 旗下 5 款原生語言旅遊 App：NihonGo（日語）、EnglishGo（英語）、EspanolGo（西語）、KoreanGo（韓語）與 MandarinGo（華語雙軌）。收錄 500 部實境對話影片、語音引導口說與雙向即時翻譯，免登入零追蹤。",
         "keywords": "AE Interactive,NihonGo,EnglishGo,EspanolGo,KoreanGo,MandarinGo,語言學習App,旅遊日語,旅遊英語,旅遊西語,旅遊韓語,華語學習",
         "brand_name": "AE Languages",
@@ -743,10 +750,10 @@ CONTENT = {
         "nav_privacy": "隱私權",
         "nav_support": "支援",
         "nav_studio": "AE 工作室",
-        "hero_badge": "5 款 APP 全部上架 · 支援 IPHONE / IPAD / IPHONE DUO · 免登入零廣告",
+        "hero_badge": "5 款 APP · IPHONE / IPAD / ANDROID 雙平台 · 免登入零廣告",
         "hero_title": "一次掌握五大目的地的 <span>地道旅遊會話</span>",
-        "hero_sub": "日語、英語、西語、韓語與華語雙軌——每款皆以 Swift 原生打造，整合 15 堂系統課、100 部實境對話短片、音標手寫與辨音挑戰、12 情境店員開口練習，以及現場雙向即時語音口譯。",
-        "status_pill": "5 款 App 皆已在 App Store 正式上架 · 基礎永久免費 · 可選 $3.99 一次買斷 Pro",
+        "hero_sub": "日語、英語、西語、韓語與華語雙軌——為 iOS 與 Android 原生打造，整合 15 堂系統課、100 部實境對話短片、音標手寫與辨音挑戰、12 情境店員開口練習，以及現場雙向即時語音口譯。",
+        "status_pill": "App Store (全 5 款) & Google Play (日/英/西/韓) 雙平台上架 · 基礎免費 · $3.99 買斷 Pro",
         "cta_primary": "選擇目的地語言 ↓",
         "cta_audio": "▶ 五語同場試聽",
         "cta_matrix": "查看完整家族 ↓",
@@ -759,9 +766,11 @@ CONTENT = {
         ],
         "picker_badge": "下一趟想飛去哪裡？",
         "picker_title": "點選語言，搶先體驗各 App 真實語音與畫面",
-        "picker_sub": "切換下方五大語言標籤，直接播放 App 內收錄的原生錄音、預覽實機介面並前往 App Store 免費下載。",
+        "picker_sub": "切換下方五大語言標籤，直接播放 App 內收錄的原生錄音、預覽實機介面並前往 App Store 或 Google Play 免費下載。",
         "btn_appstore_sub": "立即前往下載",
         "btn_appstore_main": "App Store",
+        "btn_play_sub": "Android 下載",
+        "btn_play_main": "Google Play",
         "btn_site": "前往專屬官網 →",
         "btn_play": "播放",
         "btn_playing": "播放中",
@@ -770,7 +779,7 @@ CONTENT = {
         "cmp_title": "點一下，聽五國結帳與分帳真實語音",
         "cmp_sub": "以下音檔皆擷取自 NihonGo、EnglishGo、EspanolGo、KoreanGo 與 MandarinGo（含台灣與大陸雙口音）真實上架內容。",
         "grid_badge": "AE TRAVEL GO 完整產品陣容",
-        "grid_title": "五款獨立開發、零訂閱壓力的原生語言 App",
+        "grid_title": "五款跨足 iOS 與 Android、零訂閱壓力的旅遊語言 App",
         "grid_sub": "每款皆可永久免費學完完整字音表、24 組辨音挑戰、160 張單字卡、前 3 堂課與 10 部實境短片；需要全部內容隨時以 $3.99 一次永久買斷。",
         "matrix_badge": "全系列能力一覽",
         "matrix_title": "一致的極簡體驗・針對各語言量身打磨",
@@ -783,29 +792,29 @@ CONTENT = {
             ("🎬", "每款標配 100 部實境旅遊對話短片", "全系列共 500 支場景影片涵蓋點餐、買美妝退稅、地鐵轉乘、飯店與就醫，每款附 200 句真人錄音與羅馬／IPA 音標。"),
             ("💬", "12 情境店員主動開場口說練習", "由當地店員先開口提問，錄音回答時畫面保留關鍵字詞提示，幫你克服不敢開口的緊張感。"),
             ("🗣️", "底部一鍵直達雙向即時口譯", "支援語音與鍵盤雙向即時互譯與大字全螢幕字卡，沒網路也能搭配離線翻譯包即時溝通。"),
-            ("🔒", "免註冊登入・零廣告零追蹤", "不含任何廣告聯播網與第三方分析 SDK，學習進度與複習紀錄僅保存於您的本機 UserDefaults。"),
+            ("🔒", "免註冊登入・零廣告零追蹤", "不含任何廣告聯播網與第三方分析 SDK，學習進度僅保存於本機 iOS UserDefaults 或 Android SharedPreferences。"),
         ],
         "privacy_title": "隱私權政策 — AE Languages 語言系列總站",
-        "privacy_updated": "最後更新日期：2026 年 11 月 26 日",
+        "privacy_updated": "最後更新日期：2026 年 12 月 25 日",
         "privacy_sections": [
-            ("1. 總站與五大 App 一致維持零追蹤承諾", "languages.appengine.fun 由 AE Interactive 維運。本網站不設置追蹤 Cookie、不載入廣告與第三方分析腳本，並與 NihonGo、EnglishGo、EspanolGo、KoreanGo、MandarinGo 同樣遵守「不收集任何資料」（NSPrivacyTracking = false）。"),
-            ("2. 裝置本機進度儲存與 Apple 原生架構", "五款 App 的字音學習紀錄、SRS 複習進度與字級偏好皆透過標準 Apple UserDefaults（CA92.1）存於設備本機端，語音口說與翻譯優先調用 Apple 原生框架，無需註冊帳號。"),
+            ("1. 總站與五大 App 一致維持零追蹤承諾", "languages.appengine.fun 由 AE Interactive 維運。本網站不設置追蹤 Cookie、不載入廣告與第三方分析腳本，並與旗下五款語言 App 同樣遵守「不收集任何資料」（App Store / Google Play 資料安全性：零收集與分享）。"),
+            ("2. 裝置本機進度儲存與原生架構", "五款 App 的字音紀錄、SRS 複習進度與字級偏好皆透過 iOS UserDefaults（CA92.1）或 Android SharedPreferences 存於裝置本機，語音口說與翻譯在裝置端優先執行，免註冊帳號。"),
             ("3. 各款 App 專屬隱私權頁面", "您亦可隨時檢閱 nihongo.appengine.fun/privacy、englishgo.appengine.fun/privacy、espanolgo.appengine.fun/privacy、koreango.appengine.fun/privacy 與 mandaringo.appengine.fun/privacy。"),
             ("4. 聯絡 AE Interactive", "任何疑問請來信 help@appengine.fun。"),
         ],
         "support_title": "技術支援與相容說明 — AE Languages 總站",
-        "support_sub": "系統需求、離線翻譯包教學與五大語言 App 客服入口。",
+        "support_sub": "iOS / Android 系統需求、離線翻譯包教學與五大語言 App 客服入口。",
         "support_cards": [
-            ("離線課程、實境影片與單字卡支援機型", "五款 App 內的所有 15 堂課、100 部影片、發音表、筆順畫板、160 張單字卡與 18 堂文法皆支援 iOS / iPadOS 17.0 以上機型離線使用，完全免登入。"),
-            ("語音情境模擬與離線雙向翻譯包設定", "裝置端語音系統語言架構適用於 iOS / iPadOS 26.0+ 支援機型（所有 iOS 17+ 機型皆具備文字與關鍵句引導練習）。建議行前至系統「設定 → App → 翻譯」預載離線語言包。"),
-            ("$3.99 一次永久買斷與恢復購買", "各款 App 皆提供完整永久免費基礎版，並可選擇 $3.99 單次永久解鎖 Pro（絕無自動訂閱扣款），換機可點擊「恢復購買」免額外付費。"),
+            ("離線課程、實境影片與單字卡支援裝置", "所有 15 堂課、100 部影片、發音表、筆順畫板、160 張單字卡與 18 堂文法皆支援 iOS 17.0+ 與 Android 8.0+ 免登入離線使用（Android 透過 Play Asset Delivery 隨裝內建 100 支影片）。"),
+            ("語音情境模擬與離線雙向翻譯包設定", "iOS 可至「設定 → App → 翻譯」預載離線包；Android 採用 SpeechRecognizer 與 Google ML Kit 裝置端翻譯模型，於口譯畫面下載離線包即可無網使用。"),
+            ("$3.99 一次永久買斷與恢復購買", "各款 App 皆提供永久免費基礎版，並可選擇 $3.99 單次買斷 Pro（無自動訂閱），iOS 與 Android 皆支援恢復購買紀錄。"),
             ("客服聯繫窗口", "有任何建議或需要協助請寄信至 help@appengine.fun（通常 24 小時內回覆），或點選下方各 App 官網檢視詳細 FAQ。"),
         ],
         "footer_rights": "© 2026 AE Interactive. 保留所有權利。",
     },
     "zh-Hans": {
         "html_lang": "zh-Hans",
-        "title": "AE Languages — 五大独立语言旅游学习 App 家族｜iPhone & iPad 原生打造",
+        "title": "AE Languages — 5 款免费离线旅游语言 App（日英西韩华）",
         "desc": "集中了解 AE Interactive 旗下 5 款原生语言旅游 App：NihonGo（日语）、EnglishGo（英语）、EspanolGo（西语）、KoreanGo（韩语）与 MandarinGo（汉语双轨）。500 个实景对话视频、语音引导口语及双向翻译，免登录零追踪。",
         "keywords": "AE Interactive,NihonGo,EnglishGo,EspanolGo,KoreanGo,MandarinGo,语言学习App,旅游日语,旅游英语,旅游西语,旅游韩语,汉语学习",
         "brand_name": "AE Languages",
@@ -815,10 +824,10 @@ CONTENT = {
         "nav_privacy": "隐私政策",
         "nav_support": "技术支持",
         "nav_studio": "AE 工作室",
-        "hero_badge": "5 款 APP 全部上线 · 支持 IPHONE / IPAD / IPHONE DUO · 免登录零广告",
+        "hero_badge": "5 款 APP · IPHONE / IPAD / ANDROID 双平台 · 免登录零广告",
         "hero_title": "轻松拿下五大旅行目的地的 <span>地道当地会话</span>",
-        "hero_sub": "日语、英语、西语、韩语与汉语双轨——每款均采用纯 Swift 原生打造，整合 15 节系统课程、100 个实景对话视频、音标描红与辨音特训、12 情景店员开口模拟及现场双向实时翻译。",
-        "status_pill": "5 款 App 均已在 App Store 正式上线 · 基础永久免费 · 可选 $3.99 一次买断 Pro",
+        "hero_sub": "日语、英语、西语、韩语与汉语双轨——面向 iOS 与 Android 原生打造，整合 15 节系统课程、100 个实景对话视频、音标描红与辨音特训、12 情景店员开口模拟及现场双向实时翻译。",
+        "status_pill": "App Store (全5款) & Google Play (日/英/西/韩) 双平台上线 · 免费学基础 · $3.99 买断 Pro",
         "cta_primary": "选择目的地语言 ↓",
         "cta_audio": "▶ 五语同场对比",
         "cta_matrix": "查看完整家族 ↓",
@@ -831,9 +840,11 @@ CONTENT = {
         ],
         "picker_badge": "下一站飞去哪里？",
         "picker_title": "点击下方语言，抢先试听各 App 真人发音与界面",
-        "picker_sub": "切换五大语言胶囊卡片，直接试听内置高清录音、查看实机截图并直达 App Store 免费下载。",
+        "picker_sub": "切换五大语言胶囊卡片，直接试听内置高清录音、查看实机截图并直达 App Store 或 Google Play 免费下载。",
         "btn_appstore_sub": "前往免费下载",
         "btn_appstore_main": "App Store",
+        "btn_play_sub": "Android 下载",
+        "btn_play_main": "Google Play",
         "btn_site": "访问专属官网 →",
         "btn_play": "播放",
         "btn_playing": "播放中",
@@ -842,7 +853,7 @@ CONTENT = {
         "cmp_title": "点击对比五国语言地道结账与刷卡说法",
         "cmp_sub": "以下音频直接采自 NihonGo、EnglishGo、EspanolGo、KoreanGo 及 MandarinGo（含台湾与普通话双口音）正式上架版本。",
         "grid_badge": "AE TRAVEL GO 全系矩阵",
-        "grid_title": "五款原生无广告、拒绝订阅制的旅游语言 App",
+        "grid_title": "五款覆盖 iOS 与 Android、拒绝订阅制的旅游语言 App",
         "grid_sub": "每款均可免费学完完整音表、24 组辨音挑战、160 张词卡、前 3 节课程与 10 支实景短片；满意后可一次 $3.99 永久解锁全套。",
         "matrix_badge": "全系列横向对比",
         "matrix_title": "统一极简架构 · 针对每种语言深度打磨",
@@ -855,22 +866,22 @@ CONTENT = {
             ("🎬", "每款均附 100 个实景对话短视频", "全系共 500 个实拍旅游情境视频，附带 200 句原生真人录音、音标 IPA 与实用出行礼仪小贴士。"),
             ("💬", "12 情景由店员先开口的互动模拟", "店员先提问、录音时画面持续显示关键提示句，助你跨出开口说外语的第一步。"),
             ("🗣️", "底栏一键直达双向实时翻译", "支持语音与键盘双输入，带全屏大字卡片给本地店员看，出行前下载离线包无网也能译。"),
-            ("🔒", "免账号登录 · 零广告零追踪", "绝不接入任何广告或第三方统计 SDK，学习进度仅保存于您的设备本地 UserDefaults。"),
+            ("🔒", "免账号登录 · 零广告零追踪", "绝不接入任何广告或第三方统计 SDK，学习进度仅保存于本机 iOS UserDefaults 或 Android SharedPreferences。"),
         ],
         "privacy_title": "隐私政策 — AE Languages 语言家族门户",
-        "privacy_updated": "最后更新日期：2026 年 11 月 26 日",
+        "privacy_updated": "最后更新日期：2026 年 12 月 25 日",
         "privacy_sections": [
-            ("1. 门户站与五款 App 统一坚持零追踪", "languages.appengine.fun 由 AE Interactive 运营。本网站不设追踪 Cookie，不加载广告或统计脚本，与旗下五款应用同样遵守 App Store“不收集数据”声明（NSPrivacyTracking = false）。"),
-            ("2. 本地存储与端侧框架", "五款应用的学习记录与词卡间隔仅保存于本地 Apple UserDefaults（CA92.1），语音口语及双向翻译优先调用 Apple 原生框架运行，免注册登录。"),
+            ("1. 门户站与五款 App 统一坚持零追踪", "languages.appengine.fun 由 AE Interactive 运营。本网站不设追踪 Cookie，不加载广告或统计脚本，与旗下五款应用同样遵守 App Store / Google Play 零数据收集与零分享承诺。"),
+            ("2. 本地存储与端侧框架", "学习记录与词卡间隔仅保存于本地 iOS UserDefaults（CA92.1）或 Android SharedPreferences；语音口语及双向翻译优先在本地端侧执行，免注册登录。"),
             ("3. 各款 App 独立隐私页面", "您可分别访问 nihongo.appengine.fun/privacy、englishgo.appengine.fun/privacy、espanolgo.appengine.fun/privacy、koreango.appengine.fun/privacy 与 mandaringo.appengine.fun/privacy。"),
             ("4. 联系我们", "如有隐私疑问，请发送邮件至 help@appengine.fun。"),
         ],
         "support_title": "技术支持与常见问题 — AE Languages",
-        "support_sub": "设备系统要求、离线翻译包预载指引与开发者支持。",
+        "support_sub": "iOS / Android 系统要求、离线翻译包预载指引与开发者支持。",
         "support_cards": [
-            ("离线课程、视频与词卡兼容范围", "所有 15 节课程、100 个实景视频、发音表、手写画板、160 张记忆卡与 18 节语法测验在 iOS / iPadOS 17.0 及以上设备免登录离线可用。"),
-            ("互动语音练习与离线翻译包配置", "端侧系统语言对话支持 iOS / iPadOS 26.0+ 兼容机型，全系 iOS 17+ 均保留关键短语引导。出行前可在“系统设置 → App → 翻译”下载离线包。"),
-            ("$3.99 永久买断与恢复购买", "每款均提供大方永久免费版及 $3.99 单次买断 Pro，无任何订阅自动续费；更换设备点击“恢复购买”即可同步。"),
+            ("离线课程、视频与词卡兼容范围", "所有 15 节课程、100 个实景视频、发音表、手写画板、160 张记忆卡与 18 节语法测验在 iOS 17.0+ 及 Android 8.0+ 设备免登录离线可用（Android 内置 Play Asset Delivery 视频包）。"),
+            ("互动语音练习与离线翻译包配置", "iOS 可在系统“设置 → App → 翻译”预载离线包；Android 使用系统 SpeechRecognizer 与 Google ML Kit 本地翻译包，离线也能即时翻译。"),
+            ("$3.99 永久买断与恢复购买", "每款均提供永久免费版及 $3.99 单次买断 Pro（无自动续费），iOS 与 Android 均支持一键恢复购买。"),
             ("联系支持团队", "如遇问题请写信至 help@appengine.fun（通常 24 小时内回复），或前往各 App 独立网站查看详情。"),
         ],
         "footer_rights": "© 2026 AE Interactive. 保留所有权利。",
@@ -887,10 +898,10 @@ CONTENT = {
         "nav_privacy": "プライバシー",
         "nav_support": "サポート",
         "nav_studio": "AE スタジオ",
-        "hero_badge": "全5アプリ配信中 · IPHONE / IPAD / IPHONE DUO 対応 · アカウント不要",
+        "hero_badge": "全5アプリ · IPHONE / IPAD / ANDROID 対応 · アカウント不要 · 広告ゼロ",
         "hero_title": "旅先のリアルな一言を、<span>5つの言語でそのまま口に</span>",
-        "hero_sub": "日本語・英語・スペイン語・韓国語・中国語。すべて Swift ネイティブ製で、15課カリキュラム・現地実境会話動画100本・発音＆筆順ラボ・12場面ロールプレイ・リアルタイム双方向通訳を搭載。",
-        "status_pill": "全5アプリ App Store 配信中 · ずっと無料スタート · Pro 一度きり $3.99",
+        "hero_sub": "日本語・英語・スペイン語・韓国語・中国語。iOS & Android 対応で15課カリキュラム・現地実境会話動画100本・発音＆筆順ラボ・12場面ロールプレイ・リアルタイム双方向通訳を搭載。",
+        "status_pill": "App Store (全5種) & Google Play (日/英/西/韓) で配信中 · ずっと無料スタート · Pro $3.99",
         "cta_primary": "言語を選ぶ ↓",
         "cta_audio": "▶ 5言語を聴き比べる",
         "cta_matrix": "全アプリ一覧 ↓",
@@ -903,9 +914,11 @@ CONTENT = {
         ],
         "picker_badge": "次の目的地はどこですか？",
         "picker_title": "言語を選んで各アプリの音声と画面をプレビュー",
-        "picker_sub": "下のタブを切り替えると、各アプリに収録されている本物のMP3音声・実機画面・App Storeリンクをすぐに確認できます。",
+        "picker_sub": "下のタブを切り替えると、各アプリに収録されている本物のMP3音声・実機画面・App Store と Google Play のリンクをすぐに確認できます。",
         "btn_appstore_sub": "App Store で入手",
         "btn_appstore_main": "App Store",
+        "btn_play_sub": "Google Play で入手",
+        "btn_play_main": "Google Play",
         "btn_site": "公式サイトを見る →",
         "btn_play": "再生",
         "btn_playing": "再生中",
@@ -914,7 +927,7 @@ CONTENT = {
         "cmp_title": "お会計・カード払いのフレーズを5言語で聴き比べ",
         "cmp_sub": "NihonGo・EnglishGo・EspanolGo・KoreanGo・MandarinGo（台湾＆中国本土の両発音）に収録されたネイティブ音声をワンタップ再生。",
         "grid_badge": "TRAVEL LANGUAGE GO ファミリー",
-        "grid_title": "サブスクなし・広告なし・全5アプリ完全ラインナップ",
+        "grid_title": "サブスクなし・広告なし・iOS & Android 全5アプリ",
         "grid_sub": "全アプリ、発音チャート・聞き分け24組・160単語帳・1〜3課・動画10本がずっと無料。気に入ったら $3.99 一度きりの買い切りで全解放できます。",
         "matrix_badge": "スペック一覧",
         "matrix_title": "統一された使いやすさ。言語ごとの深いこだわり。",
@@ -927,22 +940,22 @@ CONTENT = {
             ("🎬", "各アプリに現地実境動画 100本（合計500本）", "空港、カフェ、飲食、ショッピング、地下鉄乗り換え、緊急時まで旅の動線に沿って収録（各200音声）。"),
             ("💬", "店員から話しかける12場面ロールプレイ", "現地スタッフの質問からスタートし、画面上のヒントを見ながら声に出して3ステップの会話練習。"),
             ("🗣️", "右端タブから即起動・双方向音声通訳", "自国語 ⇄ 現地語を音声とテキストで即時翻訳。店員に見せられる全画面カード付きでオフライン翻訳パックにも対応。"),
-            ("🔒", "ログイン不要・トラッキングゼロ", "広告SDKや外部アナリティクスは一切なし。学習履歴は端末内の Apple UserDefaults にのみ保存されます。"),
+            ("🔒", "ログイン不要・トラッキングゼロ", "広告SDKや外部アナリティクスは一切なし。学習履歴は iOS UserDefaults または Android SharedPreferences にのみ保存されます。"),
         ],
         "privacy_title": "プライバシーポリシー — AE Languages",
-        "privacy_updated": "最終更新日：2026年11月26日",
+        "privacy_updated": "最終更新日：2026年12月25日",
         "privacy_sections": [
-            ("1. 当ポータルおよび全5アプリのゼロ・トラッキング方針", "languages.appengine.fun は AE Interactive が運営しています。追跡Cookie、広告、アナリティクスを一切含まず、全5アプリと同様に App Store「データ収集なし」（NSPrivacyTracking = false）を徹底しています。"),
-            ("2. オンデバイス処理と端末内データ保存", "単語帳・筆順の進捗・文字サイズ設定はすべて端末内の Apple UserDefaults（CA92.1）に保存され、音声練習および双方向翻訳は Apple 純正フレームワークにより端末上を優先して動作します。"),
+            ("1. 当ポータルおよび全5アプリのゼロ・トラッキング方針", "languages.appengine.fun は AE Interactive が運営しています。追跡Cookie、広告、アナリティクスを一切含まず、App Store「データ収集なし」および Google Play データセーフティ準拠を徹底しています。"),
+            ("2. オンデバイス処理と端末内データ保存", "学習進捗と設定は端末内の Apple UserDefaults（CA92.1）または Android SharedPreferences に保存され、iOS / Android いずれも端末内処理を優先して動作します。"),
             ("3. 各アプリの個別プライバシーページ", "nihongo.appengine.fun/privacy、englishgo.appengine.fun/privacy、espanolgo.appengine.fun/privacy、koreango.appengine.fun/privacy、mandaringo.appengine.fun/privacy もご確認いただけます。"),
             ("4. お問い合わせ", "ご質問は help@appengine.fun までお送りください。"),
         ],
         "support_title": "サポート＆動作環境 — AE Languages",
-        "support_sub": "5アプリ共通の対応iOS要件、オフライン翻訳パックの設定方法、および窓口のご案内。",
+        "support_sub": "iOS & Android 対応要件、オフライン翻訳パックの設定方法、および窓口のご案内。",
         "support_cards": [
-            ("オフライン学習コンテンツの動作環境", "全15課、実境動画100本、発音ラボ、手書きボード、160単語帳、文法18問はすべてアカウント登録なしで iOS / iPadOS 17.0 以降の iPhone・iPad でオフライン動作します。"),
-            ("音声ロールプレイとオフライン翻訳パック設定", "オンデバイス音声システム言語モデルは iOS / iPadOS 26.0+ 対応機種でフル動作し、すべての iOS 17+ 端末でフレーズガイドが利用可能です。旅行前に「設定 → アプリ → 翻訳」から言語パックをダウンロードしてください。"),
-            ("$3.99 買い切り Pro と購入の復元", "全アプリに永続無料枠と一度きり $3.99 の買い切り Pro（月額課金なし）を用意。機種変更時は「購入を復元」で即時復元できます。"),
+            ("オフライン学習コンテンツの動作環境", "全15課、実境動画100本、発音ラボ、手書きボード、160単語帳、文法18問はログイン不要で iOS / iPadOS 17.0+ および Android 8.0+（Play Asset Delivery 内蔵）で動作します。"),
+            ("音声ロールプレイとオフライン翻訳パック設定", "iOS は「設定 → アプリ → 翻訳」、Android は通訳タブ内の「オフラインモデル」(Google ML Kit) から事前に言語パックをダウンロードできます。"),
+            ("$3.99 買い切り Pro と購入の復元", "全アプリに永続無料枠と一度きり $3.99 の買い切り Pro（月額課金なし）を用意。iOS / Android とも「購入を復元」に対応しています。"),
             ("開発者サポート窓口", "ご不明点は help@appengine.fun まで（通常24時間以内にご返信）。各アプリの詳細は下記の個別サイトでもご確認いただけます。"),
         ],
         "footer_rights": "© 2026 AE Interactive. All rights reserved.",
@@ -959,10 +972,10 @@ CONTENT = {
         "nav_privacy": "개인정보",
         "nav_support": "고객지원",
         "nav_studio": "AE 스튜디오",
-        "hero_badge": "5개 앱 정식 출시 · IPHONE / IPAD / IPHONE DUO 지원 · 로그인/광고 없음",
+        "hero_badge": "5개 앱 · IPHONE / IPAD / ANDROID 지원 · 로그인/광고 없음",
         "hero_title": "다음 여행지에서 바로 통하는 <span>5개 언어 실전 회화</span>",
-        "hero_sub": "일본어·영어·스페인어·한국어·중국어를 각각 100% 네이티브 Swift로 제작했습니다. 15개 핵심 유닛, 실전 여행 회화 영상 100편, 발음·필기 랩, 12장면 음성 롤플레이, 양방향 실시간 통역을 무료로 시작하세요.",
-        "status_pill": "App Store 5개 앱 전체 정식 출시 · 무료 기본 제공 · 평생 잠금해제 $3.99",
+        "hero_sub": "일본어·영어·스페인어·한국어·중국어를 iOS와 Android 네이티브로 제작했습니다. 15개 핵심 유닛, 실전 여행 회화 영상 100편, 발음·필기 랩, 12장면 음성 롤플레이, 양방향 실시간 통역을 무료로 시작하세요.",
+        "status_pill": "App Store(전 5종) & Google Play(일·영·스·한) 출시 완료 · 무료 시작 · $3.99 평생 구매",
         "cta_primary": "언어 선택하기 ↓",
         "cta_audio": "▶ 5개국어 음성 비교",
         "cta_matrix": "전체 라인업 보기 ↓",
@@ -975,9 +988,11 @@ CONTENT = {
         ],
         "picker_badge": "다음 여행지는 어디인가요?",
         "picker_title": "원하는 언어를 눌러 오디오와 실제 화면을 미리 보세요",
-        "picker_sub": "아래 5가지 언어 탭을 클릭하면 각 앱에 수록된 실제 원어민 음성, 스크린샷, App Store 다운로드 및 공식 사이트로 바로 이동할 수 있습니다.",
+        "picker_sub": "아래 5가지 언어 탭을 클릭하면 각 앱에 수록된 실제 원어민 음성, 스크린샷, App Store · Google Play 다운로드로 바로 이동할 수 있습니다.",
         "btn_appstore_sub": "무료 다운로드",
         "btn_appstore_main": "App Store",
+        "btn_play_sub": "Android 다운로드",
+        "btn_play_main": "Google Play",
         "btn_site": "공식 사이트 열기 →",
         "btn_play": "재생",
         "btn_playing": "재생 중",
@@ -986,7 +1001,7 @@ CONTENT = {
         "cmp_title": "계산·카드 결제 표현을 5개 언어로 바로 비교해 보세요",
         "cmp_sub": "NihonGo, EnglishGo, EspanolGo, KoreanGo, MandarinGo(대만·중국 본토 성조 포함)에 실제로 내장된 스튜디오 오디오입니다.",
         "grid_badge": "AE TRAVEL GO 시리즈 전체 보기",
-        "grid_title": "구독 결제·광고 없는 5가지 네이티브 외국어 앱",
+        "grid_title": "구독 결제·광고 없는 iOS · Android 외국어 앱 5종",
         "grid_sub": "모든 앱은 음운 차트, 24쌍 듣기 훈련, 160 SM-2 단어 카드, 레슨 1~3 및 영상 10편을 영구 무료로 제공하며 $3.99 1회 결제로 전체를 잠금 해제할 수 있습니다.",
         "matrix_badge": "한눈에 보는 비교표",
         "matrix_title": "하나의 직관적인 학습 흐름, 언어별 맞춤 설계",
@@ -999,22 +1014,22 @@ CONTENT = {
             ("🎬", "앱당 100편, 총 500편의 현지 회화 영상", "공항, 카페, 식당, 쇼핑, 지하철 환승, 응급 상황까지 실제 동선에 맞춰 구성(앱당 원어민 오디오 200개)."),
             ("💬", "직원이 먼저 말을 거는 12장면 말하기 연습", "상대방 질문으로 대화가 시작되며 화면 위 한국어·원어 힌트 카드를 보며 자연스럽게 3단계를 완주합니다."),
             ("🗣️", "오른쪽 탭 원터치 양방향 실시간 통역", "음성·키보드 양방향 번역과 직원에게 바로 보여주는 전체 화면 큰 글씨 카드를 지원합니다."),
-            ("🔒", "계정 가입 없음 · 광고/추적 제로", "광고 SDK 및 외부 추적 코드가 전혀 없으며 학습 기록은 Apple UserDefaults로 기기에만 안전하게 저장됩니다."),
+            ("🔒", "계정 가입 없음 · 광고/추적 제로", "광고 SDK 및 외부 추적 코드가 전혀 없으며 학습 기록은 iOS UserDefaults 또는 Android SharedPreferences로 기기에만 안전하게 저장됩니다."),
         ],
         "privacy_title": "개인정보 처리방침 — AE Languages",
-        "privacy_updated": "최종 업데이트: 2026년 11월 26일",
+        "privacy_updated": "최종 업데이트: 2026년 12월 25일",
         "privacy_sections": [
-            ("1. 포털 및 5개 앱 전체 추적 제로 원칙", "languages.appengine.fun은 AE Interactive가 운영하며 추적 쿠키, 광고, 서드파티 분석 스크립트를 사용하지 않습니다. 모든 5개 앱은 App Store '수집되는 데이터 없음'(NSPrivacyTracking = false)을 준수합니다."),
-            ("2. 기기 내 저장 및 Apple 네이티브 처리", "단어 카드 복습, 필기 진도, 글꼴 크기 설정은 기기 내부 Apple UserDefaults(CA92.1)에만 저장되며 음성 연습 및 양방향 번역은 Apple 네이티브 프레임워크를 통해 실행됩니다."),
+            ("1. 포털 및 5개 앱 전체 추적 제로 원칙", "languages.appengine.fun은 AE Interactive가 운영하며 추적 쿠키, 광고, 서드파티 분석 스크립트를 사용하지 않습니다. App Store '수집되는 데이터 없음' 및 Google Play 데이터 보안 기준(수집·공유 없음)을 준수합니다."),
+            ("2. 기기 내 저장 및 네이티브 처리", "학습 진도와 설정은 기기 내부 Apple UserDefaults(CA92.1) 또는 Android SharedPreferences에만 저장되며 iOS·Android 모두 기기 내 처리를 우선합니다."),
             ("3. 각 앱별 개인정보 안내 페이지", "nihongo.appengine.fun/privacy, englishgo.appengine.fun/privacy, espanolgo.appengine.fun/privacy, koreango.appengine.fun/privacy, mandaringo.appengine.fun/privacy에서도 확인할 수 있습니다."),
             ("4. 문의처", "개인정보 및 앱 관련 문의는 help@appengine.fun으로 보내주세요."),
         ],
         "support_title": "고객지원 및 호환 안내 — AE Languages",
-        "support_sub": "5개 앱 공통 iOS 호환성, 오프라인 번역 팩 설치 안내 및 개발자 지원 채널.",
+        "support_sub": "iOS & Android 호환성, 오프라인 번역 팩 설치 안내 및 개발자 지원 채널.",
         "support_cards": [
-            ("오프라인 학습·영상·단어장 지원 기기", "모든 15개 유닛, 100편 영상, 발음 차트, 필순 캔버스, 160개 단어 카드 및 18개 문법 퀴즈는 로그인 없이 iOS / iPadOS 17.0+ 기기에서 오프라인으로 작동합니다."),
-            ("음성 롤플레이 및 오프라인 번역 팩 다운로드", "기기 내 시스템 언어 대화 모델은 iOS / iPadOS 26.0+ 호환 기기에서 동작하며 모든 iOS 17+ 기기에서 힌트 기반 연습이 가능합니다. 출국 전 iOS 설정 → 앱 → 번역에서 오프라인 언어 팩을 받아두세요."),
-            ("$3.99 1회 평생 잠금해제 및 복원", "모든 앱은 무료 기본 기능과 $3.99 단일 평생 구매 옵션을 제공합니다(구독 없음). 다른 기기에서도 '구매 복원'으로 복원됩니다."),
+            ("오프라인 학습·영상·단어장 지원 기기", "모든 15개 유닛, 100편 영상, 발음 차트, 필순 캔버스, 160개 단어 카드 및 18개 문법 퀴즈는 로그인 없이 iOS 17.0+ 및 Android 8.0+(Play Asset Delivery 내장)에서 오프라인으로 작동합니다."),
+            ("음성 롤플레이 및 오프라인 번역 팩 다운로드", "iOS는 설정 → 앱 → 번역에서, Android는 통역기 내 오프라인 모델(Google ML Kit)에서 언어 팩을 받아 비행기·지하철에서도 사용할 수 있습니다."),
+            ("$3.99 1회 평생 잠금해제 및 복원", "모든 앱은 무료 기본 기능과 $3.99 단일 평생 구매 옵션을 제공합니다(구독 없음). iOS와 Android 모두 '구매 복원'을 지원합니다."),
             ("개발자 직접 지원", "help@appengine.fun으로 문의하시면 보통 24시간 내에 답변드립니다."),
         ],
         "footer_rights": "© 2026 AE Interactive. All rights reserved.",
@@ -1031,10 +1046,10 @@ CONTENT = {
         "nav_privacy": "Privacidad",
         "nav_support": "Soporte",
         "nav_studio": "Estudio AE",
-        "hero_badge": "5 APPS EN APP STORE · IPHONE, IPAD E IPHONE DUO · SIN CUENTAS NI ANUNCIOS",
+        "hero_badge": "5 APPS · IPHONE, IPAD Y ANDROID · SIN CUENTAS NI ANUNCIOS",
         "hero_title": "Habla Frases Reales de Viaje en <span>5 Idiomas</span>",
-        "hero_sub": "Japonés, inglés, español, coreano y mandarín: cada app está programada de forma nativa en Swift con 15 unidades, 100 vídeos reales de viaje, laboratorio de escritura y fonética, Práctica Oral en 12 escenas e Intérprete Bidireccional en Vivo.",
-        "status_pill": "Las 5 apps ya disponibles en App Store · Gratis para siempre + Pro opcional de $3.99",
+        "hero_sub": "Japonés, inglés, español, coreano y mandarín: apps nativas para iOS y Android con 15 unidades, 100 vídeos reales de viaje, laboratorio de escritura y fonética, Práctica Oral en 12 escenas e Intérprete Bidireccional en Vivo.",
+        "status_pill": "Disponibles en App Store (5 apps) y Google Play (JP / EN / ES / KR) · Gratis + Pro único de $3.99",
         "cta_primary": "Elige tu destino ↓",
         "cta_audio": "▶ Comparar 5 idiomas",
         "cta_matrix": "Ver catálogo completo ↓",
@@ -1047,9 +1062,11 @@ CONTENT = {
         ],
         "picker_badge": "¿CUÁL ES TU PRÓXIMO DESTINO?",
         "picker_title": "Elige un idioma para escuchar y ver la app por dentro",
-        "picker_sub": "Toca cualquier idioma para escuchar los MP3 reales integrados en cada app, explorar capturas reales de iPhone y abrir App Store o su web oficial.",
+        "picker_sub": "Toca cualquier idioma para escuchar los MP3 reales integrados en cada app, ver capturas y descargar gratis en App Store o Google Play.",
         "btn_appstore_sub": "Descárgalo gratis en",
         "btn_appstore_main": "App Store",
+        "btn_play_sub": "Disponible en",
+        "btn_play_main": "Google Play",
         "btn_site": "Abrir sitio oficial →",
         "btn_play": "Reproducir",
         "btn_playing": "Sonando",
@@ -1058,7 +1075,7 @@ CONTENT = {
         "cmp_title": "Escucha cómo pedir la cuenta o pagar con tarjeta en 5 idiomas",
         "cmp_sub": "Clips MP3 extraídos directamente de NihonGo, EnglishGo, EspanolGo, KoreanGo y MandarinGo (acentos de Taiwán y China continental).",
         "grid_badge": "CATÁLOGO TRAVEL LANGUAGE GO",
-        "grid_title": "Las 5 Apps Nativas para iPhone e iPad",
+        "grid_title": "Las 5 Apps Nativas para iOS y Android",
         "grid_sub": "Comienza gratis con tablas de sonidos completas, 24 pares mínimos, 160 tarjetas SM-2, Unidades 1–3 y 10 vídeos reales; desbloquea todo para siempre con un pago único de $3.99.",
         "matrix_badge": "COMPARATIVA LADO A LADO",
         "matrix_title": "Misma claridad a una mano. Cada idioma al detalle.",
@@ -1071,22 +1088,22 @@ CONTENT = {
             ("🎬", "100 Vídeos Reales por App (500 en total)", "Escenas ordenadas desde el aterrizaje hasta emergencias, con 200 grabaciones nativas, transcripción e IPA."),
             ("💬", "Práctica Oral en 12 Escenarios Reales", "El personal local inicia la conversación y tus pistas útiles permanecen visibles en pantalla mientras hablas."),
             ("🗣️", "Intérprete Bidireccional en Vivo", "Habla o escribe entre tu idioma y japonés, inglés, español, coreano o mandarín con tarjeta a pantalla completa."),
-            ("🔒", "Sin Registro · Privacidad Total Local", "Sin cuentas, sin anuncios ni rastreadores de terceros. Tu progreso permanece únicamente en Apple UserDefaults."),
+            ("🔒", "Sin Registro · Privacidad Total Local", "Sin cuentas, sin anuncios ni rastreadores de terceros. Tu progreso permanece únicamente en iOS UserDefaults o Android SharedPreferences."),
         ],
         "privacy_title": "Política de Privacidad — AE Travel Language Series",
-        "privacy_updated": "Última actualización: 26 de noviembre de 2026",
+        "privacy_updated": "Última actualización: 25 de diciembre de 2026",
         "privacy_sections": [
-            ("1. Cero Rastreadores en este Portal y las 5 Apps", "languages.appengine.fun está operada por AE Interactive. Este sitio no utiliza cookies de seguimiento ni scripts publicitarios o analíticos, compartiendo el compromiso de cero recopilación de datos de NihonGo, EnglishGo, EspanolGo, KoreanGo y MandarinGo (NSPrivacyTracking = false)."),
-            ("2. Progreso Local y Marcos Nativos de Apple", "Tus tarjetas SRS, trazos y ajustes se guardan localmente mediante Apple UserDefaults (CA92.1). La práctica oral y traducción bidireccional utilizan marcos nativos de Apple en el dispositivo sin cuentas externas."),
+            ("1. Cero Rastreadores en este Portal y las 5 Apps", "languages.appengine.fun está operada por AE Interactive. Este sitio no utiliza cookies de seguimiento ni scripts publicitarios o analíticos, cumpliendo con cero recopilación de datos en App Store y Google Play."),
+            ("2. Progreso Local y Marcos Nativos", "Tus tarjetas SRS, trazos y ajustes se guardan localmente mediante Apple UserDefaults (CA92.1) o Android SharedPreferences. La práctica oral y traducción ejecutan marcos nativos en iOS o SpeechRecognizer y Google ML Kit offline en Android."),
             ("3. Políticas de Privacidad Individuales", "También puedes consultar nihongo.appengine.fun/privacy, englishgo.appengine.fun/privacy, espanolgo.appengine.fun/privacy, koreango.appengine.fun/privacy y mandaringo.appengine.fun/privacy."),
             ("4. Contacto", "Para cualquier consulta escríbenos a help@appengine.fun."),
         ],
         "support_title": "Soporte y Compatibilidad — AE Languages",
-        "support_sub": "Requisitos de compatibilidad, paquetes de traducción offline y contacto directo para las 5 apps.",
+        "support_sub": "Requisitos para iOS y Android, paquetes de traducción offline y contacto directo para las 5 apps.",
         "support_cards": [
-            ("Cursos Offline, Vídeos y Tarjetas", "Todas las unidades, los 100 vídeos por app, tablas fonéticas, lienzo de escritura, 160 tarjetas SM-2 y 18 ejercicios funcionan offline en iOS / iPadOS 17.0+ sin crear cuenta."),
-            ("Práctica Oral y Traducción Offline", "El diálogo en el dispositivo usa el modelo de lenguaje del sistema de Apple en iOS / iPadOS 26.0+ (con guía por frases en todos los iOS 17+). Descarga los paquetes offline en Ajustes de iOS → Apps → Traducir antes de viajar."),
-            ("Pago Único de $3.99 De Por Vida y Restauración", "Cada app ofrece una amplia versión gratuita permanente y mejora opcional de $3.99 (sin suscripciones). Pulsa Restaurar compras en cualquier dispositivo con tu Apple ID."),
+            ("Cursos Offline, Vídeos y Tarjetas", "Todas las unidades, los 100 vídeos por app, tablas fonéticas, lienzo de escritura, 160 tarjetas SM-2 y 18 ejercicios funcionan offline en iOS 17.0+ y Android 8.0+ (vídeos integrados mediante Play Asset Delivery)."),
+            ("Práctica Oral y Traducción Offline", "En iOS descarga paquetes offline en Ajustes → Apps → Traducir; en Android toca el botón de paquete offline dentro del Intérprete (Google ML Kit) para usarlo sin conexión."),
+            ("Pago Único de $3.99 De Por Vida y Restauración", "Cada app ofrece versión gratuita permanente y mejora opcional de $3.99 sin suscripciones. Pulsa Restaurar compras en iOS o Android cuando cambies de dispositivo."),
             ("Soporte Directo AE Interactive", "Escríbenos a help@appengine.fun (respuesta habitual en menos de 24 horas) o consulta la web dedicada de cada app."),
         ],
         "footer_rights": "© 2026 AE Interactive. Todos los derechos reservados.",
@@ -1183,10 +1200,17 @@ h1 span { background: linear-gradient(125deg, #818CF8 0%, #2DD4BF 54%, #FB7185 1
   background: #fff; color: #090D16; border: 1px solid rgba(255,255,255,0.9);
   padding: 8px 18px; gap: 9px; box-shadow: 0 10px 26px rgba(255,255,255,0.12);
 }
-.btn-appstore svg { width: 18px; height: 22px; fill: currentColor; flex-shrink: 0; }
-.btn-appstore .as-copy { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.12; text-align: left; }
-.btn-appstore .as-sub { font-size: 9.5px; font-weight: 700; opacity: 0.72; }
-.btn-appstore .as-main { font-size: 14.5px; font-weight: 850; }
+.btn-googleplay {
+  background: linear-gradient(135deg, #2DD4BF, #10B981); color: #051314; border: 1px solid rgba(94,234,212,0.9);
+  padding: 8px 18px; gap: 9px; box-shadow: 0 10px 26px rgba(45,212,191,0.22);
+}
+.btn-appstore svg, .btn-googleplay svg { width: 18px; height: 22px; fill: currentColor; flex-shrink: 0; }
+.btn-appstore .as-copy, .btn-googleplay .as-copy { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.12; text-align: left; }
+.btn-appstore .as-sub, .btn-googleplay .as-sub { font-size: 9.5px; font-weight: 700; opacity: 0.72; }
+.btn-appstore .as-main, .btn-googleplay .as-main { font-size: 14.5px; font-weight: 850; }
+.btn-play-sm {
+  background: rgba(45, 212, 191, 0.16); border-color: rgba(45, 212, 191, 0.45); color: #5EEAD4;
+}
 .stat-bar {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
   margin-top: 28px; padding: 16px; border-radius: 20px;
@@ -1361,10 +1385,25 @@ def appstore_badge_svg() -> str:
     return '<svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>'
 
 
+def playstore_badge_svg() -> str:
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.43-1.05V2.864c0-.41.16-.78.43-1.05zm1.42-.72l11.27 6.45-2.55 2.55L5.03 1.094zm0 21.812l8.72-9.0 2.55 2.55-11.27 6.45zm12.71-7.28l2.57-1.47c.84-.48.84-1.82 0-2.3l-2.57-1.47-2.85 2.62 2.85 2.62z"/></svg>'
+
+
 def appstore_button(url: str, sub: str, main: str) -> str:
     return (
         f'<a class="btn btn-appstore" href="{url}" target="_blank" rel="noopener noreferrer">'
         f'{appstore_badge_svg()}'
+        f'<span class="as-copy"><span class="as-sub">{html_mod.escape(sub)}</span>'
+        f'<span class="as-main">{html_mod.escape(main)}</span></span></a>'
+    )
+
+
+def googleplay_button(url: str, sub: str, main: str) -> str:
+    if not url:
+        return ""
+    return (
+        f'<a class="btn btn-googleplay" href="{url}" target="_blank" rel="noopener noreferrer">'
+        f'{playstore_badge_svg()}'
         f'<span class="as-copy"><span class="as-sub">{html_mod.escape(sub)}</span>'
         f'<span class="as-main">{html_mod.escape(main)}</span></span></a>'
     )
@@ -1461,15 +1500,15 @@ def head_html(lang: str, t: dict, title: str, canonical_path: str, faq_items: li
                     "@type": "SoftwareApplication",
                     "name": a["name"],
                     "softwareVersion": a["version"],
-                    "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+                    "operatingSystem": "iOS 17.0+, iPadOS 17.0+, Android 8.0+" if a.get("google_play_url") else "iOS 17.0+, iPadOS 17.0+",
                     "applicationCategory": "EducationApplication",
                     "isAccessibleForFree": True,
                     "offers": [
                         {"@type": "Offer", "name": "Free Forever", "price": "0", "priceCurrency": "USD"},
                         {"@type": "Offer", "name": f"{a['name']} Pro Lifetime", "price": "3.99", "priceCurrency": "USD"},
                     ],
-                    "downloadUrl": a["app_store_url"],
-                    "installUrl": a["app_store_url"],
+                    "downloadUrl": [a["app_store_url"], a["google_play_url"]] if a.get("google_play_url") else a["app_store_url"],
+                    "installUrl": [a["app_store_url"], a["google_play_url"]] if a.get("google_play_url") else a["app_store_url"],
                     "url": a["website_url"],
                 }
                 for a in APPS
@@ -1599,6 +1638,7 @@ def build_home(lang: str, t: dict) -> str:
             for n in (1, 2, 3)
         )
         store_btn = appstore_button(app["app_store_url"], t["btn_appstore_sub"], t["btn_appstore_main"])
+        play_btn = googleplay_button(app.get("google_play_url", ""), t["btn_play_sub"], t["btn_play_main"])
         spot_panels.append(f"""
         <article class="spot-panel{active_cls}" id="{slug}" data-slug="{slug}" style="--spot-accent:{app['accent']};">
           <div class="spot-top">
@@ -1612,6 +1652,7 @@ def build_home(lang: str, t: dict) -> str:
             </div>
             <div class="spot-actions">
               {store_btn}
+              {play_btn}
               <a class="btn btn-ghost" href="{f"{app['website_url']}/?lang={lang}" if lang != 'en' else app['website_url']}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['btn_site'])}</a>
             </div>
           </div>
@@ -1640,6 +1681,11 @@ def build_home(lang: str, t: dict) -> str:
     for app in APPS:
         slug = app["slug"]
         site_q = f"{app['website_url']}/?lang={lang}" if lang != "en" else app["website_url"]
+        play_card_link = (
+            f'<a class="btn btn-play-sm" href="{app["google_play_url"]}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t["btn_play_main"])}</a>'
+            if app.get("google_play_url")
+            else ""
+        )
         grid_cards.append(f"""
         <article class="app-card">
           <div>
@@ -1654,6 +1700,7 @@ def build_home(lang: str, t: dict) -> str:
           </div>
           <div class="app-card-links">
             <a class="btn btn-primary" href="{app['app_store_url']}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['btn_appstore_main'])}</a>
+            {play_card_link}
             <a class="btn btn-ghost" href="{site_q}" target="_blank" rel="noopener noreferrer">{html_mod.escape(t['btn_site'])}</a>
             <a class="btn btn-ghost" href="#{slug}" onclick="selectApp('{slug}')">{html_mod.escape(t['btn_focus'])}</a>
           </div>
@@ -1689,7 +1736,7 @@ def build_home(lang: str, t: dict) -> str:
     <div class="badge">{html_mod.escape(t['hero_badge'])}</div>
     <h1>{t['hero_title']}</h1>
     <p class="hero-sub">{html_mod.escape(t['hero_sub'])}</p>
-    <div class="status-pill"> {html_mod.escape(t['status_pill'])}</div>
+    <div class="status-pill">{html_mod.escape(t['status_pill'])}</div>
     <div class="hero-icons">{hero_pills}</div>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#spotlight">{html_mod.escape(t['cta_primary'])}</a>
@@ -1890,7 +1937,7 @@ def main() -> None:
             [f'    <xhtml:link rel="alternate" hreflang="{c}" href="{ORIGIN}{path if c == "en" else f"{path}?lang={c}"}"/>' for c in LANG_ORDER]
             + [f'    <xhtml:link rel="alternate" hreflang="x-default" href="{ORIGIN}{path}"/>']
         )
-        return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>2026-11-26</lastmod>\n{links}\n    <priority>{prio}</priority>\n  </url>"
+        return f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>2026-12-25</lastmod>\n{links}\n    <priority>{prio}</priority>\n  </url>"
 
     sitemap_urls = "\n".join(
         [_sm_entry("/", c, "1.0" if c == "en" else "0.9") for c in LANG_ORDER]
